@@ -1,44 +1,9 @@
 {
   "version": 3,
-  "generated_at": "2026-11-29T13:36:15.831Z",
+  "generated_at": "2026-11-30T18:19:13.326Z",
   "source": "https://api-lcd.vercel.app/api/extended",
   "list": "Extended",
   "levels": [
-    {
-      "key": "6b0c2a42d7c08f6443b8758e",
-      "id": "6b0c2a42d7c08f6443b8758e",
-      "level_id": 73725400,
-      "title": "Crazy III",
-      "creator": "DavJT",
-      "difficulty": "Insane Demon",
-      "description": "\"That's crazy. You know what's crazy too? You even beat Crazy III.\" - Sailent",
-      "image_url": "",
-      "youtube_urls": [
-        "https://www.youtube.com/watch?v=1ynspvn8KSs"
-      ],
-      "beaten_by": [
-        "SubmonsterYOY",
-        "JoZay"
-      ],
-      "rank": 1
-    },
-    {
-      "key": "6afdadc7324e790af1b944de",
-      "id": "6afdadc7324e790af1b944de",
-      "level_id": 14145098,
-      "title": "Invisible Deadlocked",
-      "creator": "KrmaL",
-      "difficulty": "Insane Demon",
-      "description": "hard",
-      "image_url": "",
-      "youtube_urls": [
-        "https://youtu.be/rjPllZX4FHI?is=FezLBqDkKcb1-Pav"
-      ],
-      "beaten_by": [
-        "xnoo"
-      ],
-      "rank": 2
-    },
     {
       "key": "6adc32d0fb84edd89ae8c0cd",
       "id": "6adc32d0fb84edd89ae8c0cd",
@@ -54,7 +19,7 @@
       "beaten_by": [
         "Smeegan"
       ],
-      "rank": 3
+      "rank": 1
     },
     {
       "key": "6acc28927b38ad426f4a7ff4",
@@ -71,7 +36,7 @@
       "beaten_by": [
         "ErickXd"
       ],
-      "rank": 4
+      "rank": 2
     },
     {
       "key": "6acc28935c9c0a5a49dd3db1",
@@ -88,7 +53,7 @@
       "beaten_by": [
         "SubmonsterYOY"
       ],
-      "rank": 5
+      "rank": 3
     },
     {
       "key": "6ae6e8f73555de070f91fca8",
@@ -105,7 +70,7 @@
       "beaten_by": [
         "luhPopoff (Cheerful Desendant)"
       ],
-      "rank": 6
+      "rank": 4
     },
     {
       "key": "6add6bc32eb523d13e8dff1f",
@@ -122,7 +87,7 @@
       "beaten_by": [
         "xnoo"
       ],
-      "rank": 7
+      "rank": 5
     },
     {
       "key": "6acc28931ee1f6dbdc8b7f57",
@@ -139,7 +104,7 @@
       "beaten_by": [
         "xnoo"
       ],
-      "rank": 8
+      "rank": 6
     },
     {
       "key": "6adc685431ba7a85271bf2da",
@@ -157,7 +122,7 @@
         "xnoo",
         "luhPopoff (Cheerful Desendant)"
       ],
-      "rank": 9
+      "rank": 7
     },
     {
       "key": "6acc2894537b893094331fac",
@@ -174,7 +139,7 @@
       "beaten_by": [
         "TheCone"
       ],
-      "rank": 10
+      "rank": 8
     },
     {
       "key": "6acc289511408a2f77087169",
@@ -196,7 +161,7 @@
         "SubmonsterYOY",
         "willy"
       ],
-      "rank": 11
+      "rank": 9
     },
     {
       "key": "6acc2897edb55e41a0581c05",
@@ -215,7 +180,7 @@
         "ErickXd",
         "Smeegan"
       ],
-      "rank": 12
+      "rank": 10
     },
     {
       "key": "6acc2897e660dc59e42019c6",
@@ -233,7 +198,7 @@
         "SubmonsterYOY",
         "xnoo"
       ],
-      "rank": 13
+      "rank": 11
     },
     {
       "key": "6acc2898babb2f0e067cacd4",
@@ -253,7 +218,7 @@
         "ErickXd",
         "luhPopoff (Cheerful Desendant)"
       ],
-      "rank": 14
+      "rank": 12
     },
     {
       "key": "6ae109893415fae2883a843e",
@@ -270,6 +235,40 @@
       "beaten_by": [
         "Aarun1217",
         "SubmonsterYOY",
+        "xnoo"
+      ],
+      "rank": 13
+    },
+    {
+      "key": "6b0dbdf96b98ce38d4ad3337",
+      "id": "6b0dbdf96b98ce38d4ad3337",
+      "level_id": 89743050,
+      "title": "Inane Demon",
+      "creator": "KiwiPenguin",
+      "difficulty": "Insane Demon",
+      "description": "consistant",
+      "image_url": "",
+      "youtube_urls": [
+        "https://youtu.be/I5dkVwV5D9c?is=OcbXNAQb6f1OZd8p"
+      ],
+      "beaten_by": [
+        "xnoo"
+      ],
+      "rank": 14
+    },
+    {
+      "key": "6b0dbdfae7d395ad6b7c665c",
+      "id": "6b0dbdfae7d395ad6b7c665c",
+      "level_id": 89743050,
+      "title": "Inane Demon",
+      "creator": "KiwiPenguin",
+      "difficulty": "Insane Demon",
+      "description": "consistant",
+      "image_url": "",
+      "youtube_urls": [
+        "https://youtu.be/I5dkVwV5D9c?is=OcbXNAQb6f1OZd8p"
+      ],
+      "beaten_by": [
         "xnoo"
       ],
       "rank": 15
