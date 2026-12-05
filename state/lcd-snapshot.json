@@ -1,60 +1,9 @@
 {
   "version": 3,
-  "generated_at": "2026-12-05T08:26:15.717Z",
+  "generated_at": "2026-12-05T08:46:19.411Z",
   "source": "https://api-lcd.vercel.app/api/extended",
   "list": "Extended",
   "levels": [
-    {
-      "key": "6acc28935c9c0a5a49dd3db1",
-      "id": "6acc28935c9c0a5a49dd3db1",
-      "level_id": 59626284,
-      "title": "Future Funk II",
-      "creator": "JonathanGD",
-      "difficulty": "Insane Demon",
-      "description": "the peakest level and song",
-      "image_url": "",
-      "youtube_urls": [
-        "https://youtu.be/r1I6cEwi4Us?si=UDo2he6MgB0HVzmN"
-      ],
-      "beaten_by": [
-        "SubmonsterYOY"
-      ],
-      "rank": 1
-    },
-    {
-      "key": "6ae6e8f73555de070f91fca8",
-      "id": "6ae6e8f73555de070f91fca8",
-      "level_id": 5155022,
-      "title": "Acropolis",
-      "creator": "Zobros",
-      "difficulty": "Insane Demon",
-      "description": "22k Attempts",
-      "image_url": "",
-      "youtube_urls": [
-        "https://www.youtube.com/watch?v=u--fjqdAixY"
-      ],
-      "beaten_by": [
-        "luhPopoff (Cheerful Desendant)"
-      ],
-      "rank": 2
-    },
-    {
-      "key": "6add6bc32eb523d13e8dff1f",
-      "id": "6add6bc32eb523d13e8dff1f",
-      "level_id": 82824219,
-      "title": "MikuMikuMikuMiku",
-      "creator": "OddMod",
-      "difficulty": "Insane Demon",
-      "description": "",
-      "image_url": "",
-      "youtube_urls": [
-        "https://youtu.be/n5QDzBiZ0eE?is=PCj36aWbdQiQue4P"
-      ],
-      "beaten_by": [
-        "xnoo"
-      ],
-      "rank": 3
-    },
     {
       "key": "6b139fb5f21d0a435af1470b",
       "id": "6b139fb5f21d0a435af1470b",
@@ -70,7 +19,7 @@
       "beaten_by": [
         "SubmonsterYOY"
       ],
-      "rank": 4
+      "rank": 1
     },
     {
       "key": "6acc28931ee1f6dbdc8b7f57",
@@ -87,7 +36,7 @@
       "beaten_by": [
         "xnoo"
       ],
-      "rank": 5
+      "rank": 2
     },
     {
       "key": "6adc685431ba7a85271bf2da",
@@ -105,7 +54,7 @@
         "xnoo",
         "luhPopoff (Cheerful Desendant)"
       ],
-      "rank": 6
+      "rank": 3
     },
     {
       "key": "6acc2894537b893094331fac",
@@ -120,7 +69,7 @@
         "https://youtu.be/MYmLcPYU9Uk?is=a44mP8KTNmqT2UpZ"
       ],
       "beaten_by": [],
-      "rank": 7
+      "rank": 4
     },
     {
       "key": "6acc289511408a2f77087169",
@@ -141,7 +90,7 @@
         "SubmonsterYOY",
         "willy"
       ],
-      "rank": 8
+      "rank": 5
     },
     {
       "key": "6acc2897edb55e41a0581c05",
@@ -160,7 +109,7 @@
         "ErickXd",
         "Smeegan"
       ],
-      "rank": 9
+      "rank": 6
     },
     {
       "key": "6acc2897e660dc59e42019c6",
@@ -178,7 +127,7 @@
         "SubmonsterYOY",
         "xnoo"
       ],
-      "rank": 10
+      "rank": 7
     },
     {
       "key": "6acc2898babb2f0e067cacd4",
@@ -197,7 +146,7 @@
         "ErickXd",
         "luhPopoff (Cheerful Desendant)"
       ],
-      "rank": 11
+      "rank": 8
     },
     {
       "key": "6ae109893415fae2883a843e",
@@ -216,7 +165,7 @@
         "SubmonsterYOY",
         "xnoo"
       ],
-      "rank": 12
+      "rank": 9
     },
     {
       "key": "6b0dbdf96b98ce38d4ad3337",
@@ -233,7 +182,7 @@
       "beaten_by": [
         "xnoo"
       ],
-      "rank": 13
+      "rank": 10
     },
     {
       "key": "6b0dbdfae7d395ad6b7c665c",
@@ -250,7 +199,7 @@
       "beaten_by": [
         "xnoo"
       ],
-      "rank": 14
+      "rank": 11
     },
     {
       "key": "6b13a1a921dc9152c95490c0",
@@ -263,6 +212,60 @@
       "image_url": "",
       "youtube_urls": [
         "https://youtu.be/X-PQT8o9-lU?is=FaYsWkgtAPRw8MQO"
+      ],
+      "beaten_by": [
+        "xnoo"
+      ],
+      "rank": 12
+    },
+    {
+      "key": "6b13cef54e4e43ee32437a09",
+      "id": "6b13cef54e4e43ee32437a09",
+      "level_id": 60619762,
+      "title": "Denouement",
+      "creator": "Synactive GD",
+      "difficulty": "Insane Demon",
+      "description": "",
+      "image_url": "",
+      "youtube_urls": [
+        "https://youtu.be/ziHvsAriE3s?is=blAMh-0TRnwNOVMX"
+      ],
+      "beaten_by": [
+        "Melonnnnnnnn",
+        "randomperson435",
+        "xnoo"
+      ],
+      "rank": 13
+    },
+    {
+      "key": "6b13cf208890ced9f6d0751e",
+      "id": "6b13cf208890ced9f6d0751e",
+      "level_id": 0,
+      "title": "Fairydust",
+      "creator": "mkComic",
+      "difficulty": "Hard Demon",
+      "description": "",
+      "image_url": "",
+      "youtube_urls": [
+        "https://youtu.be/UZ2b1dih2_U?is=2XVUdiIorjeTaV73"
+      ],
+      "beaten_by": [
+        "xnoo",
+        "Smeegan"
+      ],
+      "rank": 14
+    },
+    {
+      "key": "6b13cf34740a4fc8781f9bbe",
+      "id": "6b13cf34740a4fc8781f9bbe",
+      "level_id": 119946157,
+      "title": "The Vault of Heaven",
+      "creator": "charifma",
+      "difficulty": "Hard Demon",
+      "description": "",
+      "image_url": "",
+      "youtube_urls": [
+        "https://youtu.be/ECJDTmiyNVA?is=CcmpuNFas_ZNCQ"
       ],
       "beaten_by": [
         "xnoo"
