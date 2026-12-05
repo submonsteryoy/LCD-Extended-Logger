@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-05T05:32:14.571Z",
+  "generated_at": "2026-12-05T08:26:15.717Z",
   "source": "https://api-lcd.vercel.app/api/extended",
   "list": "Extended",
   "levels": [
@@ -119,9 +119,7 @@
       "youtube_urls": [
         "https://youtu.be/MYmLcPYU9Uk?is=a44mP8KTNmqT2UpZ"
       ],
-      "beaten_by": [
-        "TheCone"
-      ],
+      "beaten_by": [],
       "rank": 7
     },
     {
@@ -138,7 +136,6 @@
         "https://youtu.be/3JBLdg-qTok?si=onzo0le7LiHrfJ6Y"
       ],
       "beaten_by": [
-        "TheCone",
         "Smeegan",
         "xnoo",
         "SubmonsterYOY",
@@ -196,7 +193,6 @@
         "https://youtu.be/hTX0Ch5bgMw?is=ePYQuVUdSAfznRzu"
       ],
       "beaten_by": [
-        "TheCone",
         "xnoo",
         "ErickXd",
         "luhPopoff (Cheerful Desendant)"
