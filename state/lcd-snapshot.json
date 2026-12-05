@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "generated_at": "2026-12-05T08:48:14.313Z",
+  "generated_at": "2026-12-05T08:52:15.531Z",
   "source": "https://api-lcd.vercel.app/api/extended",
   "list": "Extended",
   "levels": [
@@ -168,23 +168,6 @@
       "rank": 9
     },
     {
-      "key": "6b0dbdfae7d395ad6b7c665c",
-      "id": "6b0dbdfae7d395ad6b7c665c",
-      "level_id": 89743050,
-      "title": "Inane Demon",
-      "creator": "KiwiPenguin",
-      "difficulty": "Insane Demon",
-      "description": "consistant",
-      "image_url": "",
-      "youtube_urls": [
-        "https://youtu.be/I5dkVwV5D9c?is=OcbXNAQb6f1OZd8p"
-      ],
-      "beaten_by": [
-        "xnoo"
-      ],
-      "rank": 10
-    },
-    {
       "key": "6b13a1a921dc9152c95490c0",
       "id": "6b13a1a921dc9152c95490c0",
       "level_id": 65731116,
@@ -199,7 +182,7 @@
       "beaten_by": [
         "xnoo"
       ],
-      "rank": 11
+      "rank": 10
     },
     {
       "key": "6b13cef54e4e43ee32437a09",
@@ -218,7 +201,7 @@
         "randomperson435",
         "xnoo"
       ],
-      "rank": 12
+      "rank": 11
     },
     {
       "key": "6b13cf208890ced9f6d0751e",
@@ -236,7 +219,7 @@
         "xnoo",
         "Smeegan"
       ],
-      "rank": 13
+      "rank": 12
     },
     {
       "key": "6b13cf34740a4fc8781f9bbe",
@@ -253,7 +236,7 @@
       "beaten_by": [
         "xnoo"
       ],
-      "rank": 14
+      "rank": 13
     },
     {
       "key": "6b13cf9525be4e8a24ffbaed",
@@ -271,6 +254,28 @@
         "xnoo",
         "SubMonsterYOY",
         "RG"
+      ],
+      "rank": 14
+    },
+    {
+      "key": "6b13d08c4232b02998025916",
+      "id": "6b13d08c4232b02998025916",
+      "level_id": 0,
+      "title": "Future Funk",
+      "creator": "JonathanGD",
+      "difficulty": "Hard Demon",
+      "description": "long",
+      "image_url": "",
+      "youtube_urls": [
+        "https://youtu.be/LUORMA2NvmM?is=iQskxwXFSFtmS1dY"
+      ],
+      "beaten_by": [
+        "xnoo",
+        "SubmonsterYOY",
+        "RG",
+        "Miro",
+        "ErickXd",
+        "luhPopoff (Cheerful Desendant)"
       ],
       "rank": 15
     }
