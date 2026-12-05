@@ -1,26 +1,9 @@
 {
   "version": 3,
-  "generated_at": "2026-12-05T08:46:19.411Z",
+  "generated_at": "2026-12-05T08:48:14.313Z",
   "source": "https://api-lcd.vercel.app/api/extended",
   "list": "Extended",
   "levels": [
-    {
-      "key": "6b139fb5f21d0a435af1470b",
-      "id": "6b139fb5f21d0a435af1470b",
-      "level_id": 38306937,
-      "title": "Buff This",
-      "creator": "BoyoftheCones",
-      "difficulty": "Insane Demon",
-      "description": "Ez level but surprised I fluked from 53 loll",
-      "image_url": "",
-      "youtube_urls": [
-        "https://youtu.be/cvKw8RXSIWQ?si=yMprtz_uqKKeN2XS"
-      ],
-      "beaten_by": [
-        "SubmonsterYOY"
-      ],
-      "rank": 1
-    },
     {
       "key": "6acc28931ee1f6dbdc8b7f57",
       "id": "6acc28931ee1f6dbdc8b7f57",
@@ -36,7 +19,7 @@
       "beaten_by": [
         "xnoo"
       ],
-      "rank": 2
+      "rank": 1
     },
     {
       "key": "6adc685431ba7a85271bf2da",
@@ -54,7 +37,7 @@
         "xnoo",
         "luhPopoff (Cheerful Desendant)"
       ],
-      "rank": 3
+      "rank": 2
     },
     {
       "key": "6acc2894537b893094331fac",
@@ -69,7 +52,7 @@
         "https://youtu.be/MYmLcPYU9Uk?is=a44mP8KTNmqT2UpZ"
       ],
       "beaten_by": [],
-      "rank": 4
+      "rank": 3
     },
     {
       "key": "6acc289511408a2f77087169",
@@ -90,7 +73,7 @@
         "SubmonsterYOY",
         "willy"
       ],
-      "rank": 5
+      "rank": 4
     },
     {
       "key": "6acc2897edb55e41a0581c05",
@@ -109,7 +92,7 @@
         "ErickXd",
         "Smeegan"
       ],
-      "rank": 6
+      "rank": 5
     },
     {
       "key": "6acc2897e660dc59e42019c6",
@@ -127,7 +110,7 @@
         "SubmonsterYOY",
         "xnoo"
       ],
-      "rank": 7
+      "rank": 6
     },
     {
       "key": "6acc2898babb2f0e067cacd4",
@@ -146,7 +129,7 @@
         "ErickXd",
         "luhPopoff (Cheerful Desendant)"
       ],
-      "rank": 8
+      "rank": 7
     },
     {
       "key": "6ae109893415fae2883a843e",
@@ -165,7 +148,7 @@
         "SubmonsterYOY",
         "xnoo"
       ],
-      "rank": 9
+      "rank": 8
     },
     {
       "key": "6b0dbdf96b98ce38d4ad3337",
@@ -182,7 +165,7 @@
       "beaten_by": [
         "xnoo"
       ],
-      "rank": 10
+      "rank": 9
     },
     {
       "key": "6b0dbdfae7d395ad6b7c665c",
@@ -199,7 +182,7 @@
       "beaten_by": [
         "xnoo"
       ],
-      "rank": 11
+      "rank": 10
     },
     {
       "key": "6b13a1a921dc9152c95490c0",
@@ -216,7 +199,7 @@
       "beaten_by": [
         "xnoo"
       ],
-      "rank": 12
+      "rank": 11
     },
     {
       "key": "6b13cef54e4e43ee32437a09",
@@ -235,7 +218,7 @@
         "randomperson435",
         "xnoo"
       ],
-      "rank": 13
+      "rank": 12
     },
     {
       "key": "6b13cf208890ced9f6d0751e",
@@ -253,7 +236,7 @@
         "xnoo",
         "Smeegan"
       ],
-      "rank": 14
+      "rank": 13
     },
     {
       "key": "6b13cf34740a4fc8781f9bbe",
@@ -269,6 +252,25 @@
       ],
       "beaten_by": [
         "xnoo"
+      ],
+      "rank": 14
+    },
+    {
+      "key": "6b13cf9525be4e8a24ffbaed",
+      "id": "6b13cf9525be4e8a24ffbaed",
+      "level_id": 0,
+      "title": "Forest Temple",
+      "creator": "Michigun",
+      "difficulty": "Hard Demon",
+      "description": "Pretty cool",
+      "image_url": "",
+      "youtube_urls": [
+        "https://youtu.be/ZKT1_Mq7hD0?si=gp8M9ys2pRzN7nYI"
+      ],
+      "beaten_by": [
+        "xnoo",
+        "SubMonsterYOY",
+        "RG"
       ],
       "rank": 15
     }
