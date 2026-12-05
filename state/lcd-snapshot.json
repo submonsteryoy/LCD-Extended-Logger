@@ -1,26 +1,9 @@
 {
   "version": 3,
-  "generated_at": "2026-12-05T05:23:12.992Z",
+  "generated_at": "2026-12-05T05:32:14.571Z",
   "source": "https://api-lcd.vercel.app/api/extended",
   "list": "Extended",
   "levels": [
-    {
-      "key": "6adc32d0fb84edd89ae8c0cd",
-      "id": "6adc32d0fb84edd89ae8c0cd",
-      "level_id": 9700312,
-      "title": "Crimson Clutter",
-      "creator": "RedUniverse",
-      "difficulty": "Insane Demon",
-      "description": "Dark Red Nine Circles level. pretty fun but bad mirror portals",
-      "image_url": "",
-      "youtube_urls": [
-        "https://www.youtube.com/watch?v=CV9SBp8wAQ4"
-      ],
-      "beaten_by": [
-        "Smeegan"
-      ],
-      "rank": 1
-    },
     {
       "key": "6acc28935c9c0a5a49dd3db1",
       "id": "6acc28935c9c0a5a49dd3db1",
@@ -36,7 +19,7 @@
       "beaten_by": [
         "SubmonsterYOY"
       ],
-      "rank": 2
+      "rank": 1
     },
     {
       "key": "6ae6e8f73555de070f91fca8",
@@ -53,7 +36,7 @@
       "beaten_by": [
         "luhPopoff (Cheerful Desendant)"
       ],
-      "rank": 3
+      "rank": 2
     },
     {
       "key": "6add6bc32eb523d13e8dff1f",
@@ -70,7 +53,7 @@
       "beaten_by": [
         "xnoo"
       ],
-      "rank": 4
+      "rank": 3
     },
     {
       "key": "6b139fb5f21d0a435af1470b",
@@ -87,7 +70,7 @@
       "beaten_by": [
         "SubmonsterYOY"
       ],
-      "rank": 5
+      "rank": 4
     },
     {
       "key": "6acc28931ee1f6dbdc8b7f57",
@@ -104,7 +87,7 @@
       "beaten_by": [
         "xnoo"
       ],
-      "rank": 6
+      "rank": 5
     },
     {
       "key": "6adc685431ba7a85271bf2da",
@@ -122,7 +105,7 @@
         "xnoo",
         "luhPopoff (Cheerful Desendant)"
       ],
-      "rank": 7
+      "rank": 6
     },
     {
       "key": "6acc2894537b893094331fac",
@@ -139,7 +122,7 @@
       "beaten_by": [
         "TheCone"
       ],
-      "rank": 8
+      "rank": 7
     },
     {
       "key": "6acc289511408a2f77087169",
@@ -161,7 +144,7 @@
         "SubmonsterYOY",
         "willy"
       ],
-      "rank": 9
+      "rank": 8
     },
     {
       "key": "6acc2897edb55e41a0581c05",
@@ -180,7 +163,7 @@
         "ErickXd",
         "Smeegan"
       ],
-      "rank": 10
+      "rank": 9
     },
     {
       "key": "6acc2897e660dc59e42019c6",
@@ -198,7 +181,7 @@
         "SubmonsterYOY",
         "xnoo"
       ],
-      "rank": 11
+      "rank": 10
     },
     {
       "key": "6acc2898babb2f0e067cacd4",
@@ -218,7 +201,7 @@
         "ErickXd",
         "luhPopoff (Cheerful Desendant)"
       ],
-      "rank": 12
+      "rank": 11
     },
     {
       "key": "6ae109893415fae2883a843e",
@@ -237,7 +220,7 @@
         "SubmonsterYOY",
         "xnoo"
       ],
-      "rank": 13
+      "rank": 12
     },
     {
       "key": "6b0dbdf96b98ce38d4ad3337",
@@ -254,7 +237,7 @@
       "beaten_by": [
         "xnoo"
       ],
-      "rank": 14
+      "rank": 13
     },
     {
       "key": "6b0dbdfae7d395ad6b7c665c",
@@ -267,6 +250,23 @@
       "image_url": "",
       "youtube_urls": [
         "https://youtu.be/I5dkVwV5D9c?is=OcbXNAQb6f1OZd8p"
+      ],
+      "beaten_by": [
+        "xnoo"
+      ],
+      "rank": 14
+    },
+    {
+      "key": "6b13a1a921dc9152c95490c0",
+      "id": "6b13a1a921dc9152c95490c0",
+      "level_id": 65731116,
+      "title": "64",
+      "creator": "Sillow",
+      "difficulty": "Insane Demon",
+      "description": "",
+      "image_url": "",
+      "youtube_urls": [
+        "https://youtu.be/X-PQT8o9-lU?is=FaYsWkgtAPRw8MQO"
       ],
       "beaten_by": [
         "xnoo"
